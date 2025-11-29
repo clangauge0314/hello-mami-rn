@@ -1,0 +1,22 @@
+# Node
+node_modules/
+
+# Generated
+android/
+ios/
+.expo/
+dist/
+web-build/
+
+# Build artifacts
+*.apk
+*.aab
+*.ipa
+
+# Debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# OS
+.DS_Store
